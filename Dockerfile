@@ -4,7 +4,7 @@ RUN pip install poetry==2.1.3
 
 WORKDIR /app
 
-COPY pyproject.toml poetry.lock .env  ./
+COPY pyproject.toml poetry.lock .env.docker .env.database ./
 
 RUN poetry install --without dev --no-root
 
